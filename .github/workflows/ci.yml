@@ -35,7 +35,7 @@ jobs:
       # commit in the app and nothing here; the gems are installed and cached
       # by the action, so a bin/setup inside the command finds them already
       # there.
-      - uses: ruby/setup-ruby@de492cf36cbab201753d720ce4f4e336cd688c94 # v1.336.0
+      - uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
         with:
           working-directory: ${{ inputs.working-directory }}
           bundler-cache: true
